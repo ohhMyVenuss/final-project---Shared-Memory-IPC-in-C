@@ -1,0 +1,18 @@
+# Compiled binaries and object files
+*.o
+*.core
+*.dSYM/
+shm_writer
+shm_reader
+shm_fork_demo
+test_ipc
+
+# Temporary and OS files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
